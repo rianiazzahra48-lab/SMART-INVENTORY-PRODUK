@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory",
+  "description": "Sistem manajemen stok gudang berbasis FIFO dan prediksi restock otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
